@@ -19,7 +19,7 @@ void setup() {
     display.setCursor(0,0);
     display.println("Arduino UNO R4!");
     display.println("OLED With I2C");
-    display.println("Hello World!");
+    display.println("We Are Here");
     display.display();
 
 }
